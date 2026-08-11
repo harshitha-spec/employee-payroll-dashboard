@@ -1,0 +1,11 @@
+Employee_ID,Employee_Name,Department,Salary,Joining_Date,Performance_Rating
+1001,John Doe,Engineering,80000,2023-05-15,4.5
+1002,Jane Smith,Marketing,60000,2023-07-20,3.8
+1003,Michael Johnson,Finance,75000,2023-03-10,4.2
+1004,Emily Brown,Human Resources,65000,2023-09-05,4.0
+1005,David Wilson,Operations,70000,2023-01-25,4.3
+1006,Sarah Garcia,Sales,70000,2023-06-12,3.9
+1007,Chris Martinez,Information Technology,85000,2023-08-18,4.6
+1008,Lisa Miller,Customer Service,55000,2023-04-30,3.5
+1009,Matthew Davis,Research & Development,90000,2023-02-14,4.8
+1010,Amanda Taylor,Quality Assurance,62000,2023-10-10,4.1
